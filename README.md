@@ -12,17 +12,19 @@ A comprehensive toolkit for drug discovery research that enables automated SAR a
 
 ---
 
+[User parameters](docs/USER_PARAMETERS.md) · [Example files](examples/README.md)
+
 ## 📋 Table of Contents
 
-- [Overview](#overview)
-- [Features](#features)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [API Reference](#api-reference)
-- [Contributing](#contributing)
-- [License](#license)
+- [Overview](#-overview)
+- [Features](#-features)
+- [Installation](#-installation)
+- [Quick Start](#-quick-start)
+- [Usage](#-usage)
+- [Project Structure](#-project-structure)
+- [API Reference](#-api-reference)
+- [Contributing](#-contributing)
+- [License](#-license)
 
 ---
 
@@ -68,11 +70,9 @@ AutoSARM is a professional computational chemistry tool designed to help medicin
 
 ### From Source (Recommended)
 
-```bash
-# Clone the repository
-git clone https://github.com/yourorg/autosarm.git
-cd autosarm
+From the autoSARM repository root, create the environment and install the package.
 
+```bash
 # Create conda environment
 conda env create -f environment.yml
 conda activate autosarm

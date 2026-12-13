@@ -142,7 +142,7 @@ VALUES (
 );
 ```
 
-任务创建后，`compute-foundry` operator 会把该 `pending` 行 reconcile 成一个 Argo Workflow（`sarm` 模板）并执行（2026-07-14 起，[ADR 0012](../../../docs/adr/0012-compute-scheduling-plane-argo.md)；旧的"空闲 Worker 轮询领取"模式已废弃）。⚠️ **注意：autoSARM 目前节点上无镜像、从未真正跑通**，提交后任务会在其 Argo step 处失败（`ErrImageNeverPull`），失败原因写入 `tasks.info`。
+任务创建后，`compute-foundry` operator 会把该 `pending` 行 reconcile 成一个 Argo Workflow（`sarm` 模板）并执行（2026-07-14 起，[ADR 0012](../../../../docs/adr/0012-compute-scheduling-plane-argo.md)；旧的"空闲 Worker 轮询领取"模式已废弃）。[科学镜像已发布](../../../../infra/k3s-manifests/ops/delivery/evidence/published-science-images.json)。端到端验收仍待补齐，作业失败原因可从 `tasks.info` 读取。
 
 ---
 
